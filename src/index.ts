@@ -16,7 +16,7 @@ if (!g._khagramBannerShown) {
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⢻⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀                 Powered by @topsKHA | @obsidiasync
+Powered by @topsKHA | @obsidiasync
 Version 4.16.3 beta latest
 Thanks for using khagram
 \x1b[0m`);
