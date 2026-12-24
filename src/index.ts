@@ -1,4 +1,4 @@
-export { Telegraf } from './telegraf'
+export { Telegraf, Telegraf as khagram } from './telegraf'
 export { Context, NarrowedContext } from './context'
 export { Composer } from './composer'
 export { Middleware, MiddlewareFn, MiddlewareObj } from './middleware'
