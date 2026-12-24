@@ -25,10 +25,6 @@ Bots are special [Telegram](https://telegram.org) accounts designed to handle me
 ### Features
 
 - Full [Telegram Bot API 7.1](https://core.telegram.org/bots/api) support
-- Auto **Cyan ASCII Art** banner on startup (anti-spam via `globalThis`)
-- Built-in **Logger** berwarna di terminal (`logger`)
-- Built-in **Anti-Spam / Rate Limiter** (`rateLimit`)
-- Built-in **Owner Guard** (`onlyOwner`)
 - Built-in **Rich Card Builder** (`sendCard`) dengan tombol inline
 - Built-in **HTML Table Converter** (`sendRich`) — otomatis ubah `<table>`, `<tr>`, `<td>` jadi tabel rapi di Telegram
 - Excellent TypeScript typings
