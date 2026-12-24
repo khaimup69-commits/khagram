@@ -1,7 +1,7 @@
 <header>
 
 <div align="center">
-<img src="docs/assets/logo.svg" alt="logo" height="90" align="center">
+<img src="docs/assets/logo.svg" alt="logo" height="91" align="center">
 <h1 align="center">khagram.js</h1>
 
 <p>Custom Telegram Bot API Node.js <strong>@topsKHA</strong></p>
