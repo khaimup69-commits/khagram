@@ -109,3 +109,67 @@ export function sendCard(ctx: Context, options: CardOptions) {
     ...(keyboard || {})
   })
 }
+
+export interface PluginLoadOptions {
+  dir?: string
+  silent?: boolean
+}
+
+export function safeHandler(
+  name: string,
+  handler: (ctx: Context, next: () => Promise<void>) => any
+): MiddlewareFn<Context> {
+  return async (ctx, next) => {
+    try {
+      await handler(ctx, next)
+    } catch (err: any) {
+      const msg = err?.message || String(err)
+      console.error(`\x1b[31m[PLUGIN ERROR: ${name}]\x1b[0m ${msg}`)
+    }
+  }
+}
+
+export function loadPlugins(bot: any, options: PluginLoadOptions = {}) {
+  const pluginsDir = path.resolve(process.cwd(), options.dir || 'plugins')
+
+  if (!fs.existsSync(pluginsDir)) {
+    fs.mkdirSync(pluginsDir, { recursive: true })
+    if (!options.silent) {
+      console.log(`\x1b[33m[KHAGRAM]\x1b[0m Folder plugins dibuat: ${pluginsDir}`)
+    }
+    return []
+  }
+
+  const files = fs
+    .readdirSync(pluginsDir)
+    .filter((f) => f.endsWith('.js') && !f.startsWith('_'))
+
+  const loaded: string[] = []
+
+  for (const file of files) {
+    const fullPath = path.join(pluginsDir, file)
+    try {
+      delete require.cache[require.resolve(fullPath)]
+      const plugin = require(fullPath)
+
+      if (typeof plugin === 'function') {
+        plugin(bot)
+        loaded.push(file)
+      } else if (plugin && typeof plugin.register === 'function') {
+        plugin.register(bot)
+        loaded.push(file)
+      } else if (plugin && plugin.command && typeof plugin.handler === 'function') {
+        bot.command(plugin.command, safeHandler(file, plugin.handler))
+        loaded.push(file)
+      }
+
+      if (!options.silent) {
+        console.log(`\x1b[36m[PLUGIN]\x1b[0m Loaded: \x1b[32m${file}\x1b[0m`)
+      }
+    } catch (err: any) {
+      console.error(`\x1b[31m[PLUGIN FAIL]\x1b[0m ${file}: ${err?.message || err}`)
+    }
+  }
+
+  return loaded
+}
