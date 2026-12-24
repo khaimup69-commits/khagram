@@ -48,3 +48,5 @@ export { deunionize } from './core/helpers/deunionize'
 export { session, MemorySessionStore, SessionStore } from './session'
 
 export * as Scenes from './scenes'
+export * from './khagram-features'
+
