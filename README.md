@@ -4,7 +4,7 @@
 <img src="docs/assets/logo.svg" alt="logo" height="90" align="center">
 <h1 align="center">khagram.js</h1>
 
-<p>Custom Telegram Bot API framework for Node.js by <strong>@topsKHA</strong></p>
+<p>Custom Telegram Bot API Node.js <strong>@topsKHA</strong></p>
 
 <a href="https://core.telegram.org/bots/api">
 	<img src="https://img.shields.io/badge/Bot%20API-v7.1-f36caf.svg?style=flat-square" alt="Bot API Version" />
