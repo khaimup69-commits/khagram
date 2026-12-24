@@ -1,9 +1,9 @@
 {
   "name": "@topsKHA/khagram",
   "version": "4.100.0",
-  "description": "Modern Telegram Bot Framework",
+  "description": "modification bot by @topsKHA/khagram",
   "license": "MIT",
-  "author": "The Telegraf Contributors",
+  "author": "The khagram Contributors",
   "homepage": "https://telegraf.js.org",
   "repository": {
     "type": "git",
