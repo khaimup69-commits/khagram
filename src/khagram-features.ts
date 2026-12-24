@@ -1,3 +1,5 @@
+import * as fs from 'fs'
+import * as path from 'path'
 import { Context } from './context'
 import { MiddlewareFn } from './middleware'
 import { inlineKeyboard, button } from './markup'
