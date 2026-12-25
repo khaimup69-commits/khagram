@@ -1,16 +1,16 @@
 {
-  "name": "@topsKHA/khagram",
+  "name": "@topskha/khagram",
   "version": "4.100.0",
-  "description": "modification bot by @topsKHA/khagram",
+  "description": "Custom Telegram Bot API framework for Node.js by @topsKHA",
   "license": "MIT",
-  "author": "The khagram Contributors",
-  "homepage": "https://telegraf.js.org",
+  "author": "@topsKHA",
+  "homepage": "https://github.com/khaimup69-commits/khagram#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/telegraf/telegraf.git"
+    "url": "git+https://github.com/khaimup69-commits/khagram.git"
   },
   "bugs": {
-    "url": "https://github.com/telegraf/telegraf/issues"
+    "url": "https://github.com/khaimup69-commits/khagram/issues"
   },
   "main": "lib/index.js",
   "exports": {
@@ -64,10 +64,12 @@
     "scenes.*",
     "utils.*",
     "markup.*",
-    "session.*"
+    "session.*",
+    "README.md",
+    "LICENSE"
   ],
   "bin": {
-    "telegraf": "lib/cli.mjs"
+    "khagram": "lib/cli.mjs"
   },
   "scripts": {
     "prepare": "npm run --silent build",
@@ -127,6 +129,7 @@
     "minimatch": "^10.2.6"
   },
   "keywords": [
+    "khagram",
     "telegraf",
     "telegram",
     "telegram bot api",
